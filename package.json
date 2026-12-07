@@ -18,7 +18,7 @@
     "@supabase/supabase-js": "2.120.0",
     "autoprefixer": "10.7.1",
     "framer-motion": "12.43.0",
-    "next": "14.2.35",
+    "next": "16.5.1",
     "postcss": "8.5.34",
     "react": "18.3.1",
     "react-dom": "18.3.1",
